@@ -1,0 +1,15 @@
+date,description,debit,credit,reference
+2026-10-01,Receipt INV-1001,0,2500,L001
+2026-10-02,Rent expense,900,0,L002
+2026-10-03,Supplier SUP-201,620,0,L003
+2026-10-04,Receipt INV-1002,0,1800,L004
+2026-10-05,Internet expense,85,0,L005
+2026-10-06,Receipt INV-1003,0,3200,L006
+2026-10-07,Fuel expense,140,0,L007
+2026-10-08,Equipment,1450,0,L008
+2026-10-09,Receipt INV-1004,0,2100,L009
+2026-10-10,Bank charges,25,0,L010
+2026-10-11,Transfer,4800,0,L011
+2026-10-12,Receipt INV-1005,0,2750,L012
+2026-10-12,Duplicate supplier payment,620,0,L013
+2026-10-12 23:48:00,Manual adjustment,3900,0,L014

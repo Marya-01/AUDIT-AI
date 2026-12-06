@@ -1,0 +1,13 @@
+date,description,amount,reference
+2026-10-01,Customer payment INV-1001,2500.00,B001
+2026-10-02,Office rent,-900.00,B002
+2026-10-03,Supplier payment SUP-201,-620.00,B003
+2026-10-04,Customer payment INV-1002,1800.00,B004
+2026-10-05,Internet bill,-85.00,B005
+2026-10-06,Customer payment INV-1003,3200.00,B006
+2026-10-07,Fuel expense,-140.00,B007
+2026-10-08,Equipment purchase,-1450.00,B008
+2026-10-09,Customer payment INV-1004,2100.00,B009
+2026-10-10,Bank fee,-25.00,B010
+2026-10-11,Unusual transfer,-4800.00,B011
+2026-10-12,Customer payment INV-1005,2750.00,B012

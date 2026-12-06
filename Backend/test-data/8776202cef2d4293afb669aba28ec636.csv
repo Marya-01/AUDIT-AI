@@ -1,0 +1,13 @@
+﻿invoice_number,supplier_name,invoice_date,subtotal,tax_amount,amount,currency,description
+INV-2026-1001,Al Noor Office Supplies,2026-10-05,1250.0,187.5,1437.5,USD,Office stationery and printer paper
+INV-2026-1001,Al Noor Office Supplies,2026-10-05,1250.0,187.5,1437.5,USD,Office stationery and printer paper
+INV 2026 204,Modern Tech Trading,2026-10-12,3600.0,540.0,4140.0,USD,Computer accessories and cables
+INV-2026-204,Modern Tech Trading,2026-10-12,3600.0,540.0,4140.0,USD,Computer accessories and cables
+INV-2026-3001,Bright Star Supplies,2026-10-15,2000.0,300.0,2300.0,USD,Office equipment
+INV-2026-3002,Bright Star Supplies,2026-10-15,2000.0,300.0,2300.0,USD,Office equipment
+INV-2026-4001,Green Valley Cleaning,2026-10-18,850.0,127.5,977.5,USD,Cleaning materials
+INV-2026-4002,City Transport Services,2026-10-20,2100.0,315.0,2415.0,USD,Local transportation services
+INV-2026-5001,Al Noor Office Supplies,2026-10-22,500.0,75.0,575.0,USD,Printer toner
+INV-2026-5002,Modern Tech Trading,2026-10-24,1250.0,187.5,1437.5,USD,Network accessories
+,Desert Line Services,2026-10-25,700.0,105.0,805.0,USD,Maintenance service - missing invoice number
+INV-2026-6001,Horizon Stationery,2026-10-27,300.0,,300.0,USD,Stationery purchase - tax amount not provided
